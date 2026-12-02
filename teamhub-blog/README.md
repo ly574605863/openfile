@@ -27,10 +27,10 @@ flowchart LR
     Runner -->|回传状态、事件与产物| Taskboard
 ```
 
-## 项目附件
+## 项目图集
 
-![GitHub 风格的 404 插画](./404.svg)
-
-原始 PNG 文件（每张包含一个 ZIP 分片）：
-
-[photo-01.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-01.png) · [photo-02.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-02.png) · [photo-03.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-03.png) · [photo-04.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-04.png) · [photo-05.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-05.png) · [photo-06.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-06.png) · [photo-07.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-07.png) · [photo-08.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-08.png) · [photo-09.png](https://github.com/ly574605863/openfile/raw/refs/heads/master/photo-09.png)
+| | | |
+|---|---|---|
+| ![404](../photo-01.png) | ![404](../photo-02.png) | ![404](../photo-03.png) |
+| ![404](../photo-04.png) | ![404](../photo-05.png) | ![404](../photo-06.png) |
+| ![404](../photo-07.png) | ![404](../photo-08.png) | ![404](../photo-09.png) |
